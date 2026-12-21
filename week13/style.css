@@ -36,7 +36,7 @@ table{
     unicode-bidi: isolate;
     border-spacing: 2px;
     text-indent: initial;
-    
+    border-spacing: 2px;
 }
 body{
     font-family:Arial, Helvetica, sans-serif;
@@ -49,6 +49,12 @@ body{
 tbody{
     display: table-row-group;
     vertical-align: middle;
+    unicode-bidi: isolate;
+    border-color: inherit;
+}
+tr{
+    display: table-row;
+    vertical-align: inherit;
     unicode-bidi: isolate;
     border-color: inherit;
 }
