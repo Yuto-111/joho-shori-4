@@ -11,5 +11,44 @@ h1{
     text-align: center;
 }
 p{
-    font-size: 24px;
+    font-size: 18px;
+}
+h2{
+    font-size: 30px;
+    color: #1a5490;
+    border-left: 5px solid #1a5490;
+}
+table{
+    width: 100%;
+    border-collapse:collapse;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-left-width: 1px;
+    border-bottom-width: 1px;
+    margin: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+table{
+    display: table;
+    box-sizing: border-box;
+    text-indent: initial;
+    unicode-bidi: isolate;
+    border-spacing: 2px;
+    text-indent: initial;
+    
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+    margin:0;
+    padding:20px;
+}
+tbody{
+    display: table-row-group;
+    vertical-align: middle;
+    unicode-bidi: isolate;
+    border-color: inherit;
 }
